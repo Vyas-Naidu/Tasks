@@ -1,0 +1,33 @@
+.suggestions-container {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.user-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+}
+
+.user-card h3 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.user-card p {
+  margin: 5px 0;
+}
+
+.no-results {
+  margin-top: 15px;
+  font-size: 18px;
+  color: red;
+}

@@ -1,0 +1,16 @@
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+}
+
+.card img {
+  width: 120px;
+  border-radius: 50%;
+}
+
+.stats {
+  margin: 20px 0;
+}
