@@ -1,0 +1,33 @@
+.rating-container {
+  text-align: center;
+}
+
+.stars {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.star {
+  font-size: 50px;
+  cursor: pointer;
+
+  color: gray;
+
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+.star.active {
+  color: gold;
+}
+
+.rating-text {
+  font-size: 20px;
+}

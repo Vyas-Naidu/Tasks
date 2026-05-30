@@ -1,0 +1,39 @@
+@media (max-width: 768px) {
+
+  .form-container {
+    padding: 30px;
+  }
+
+  .step {
+    width: 42px;
+    height: 42px;
+  }
+
+  .form-step h2,
+  .review h2 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .form-container {
+    padding: 22px;
+  }
+
+  .step {
+    width: 36px;
+    height: 36px;
+
+    font-size: 0.9rem;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .review-item strong {
+    width: 100%;
+    margin-bottom: 5px;
+  }
+}

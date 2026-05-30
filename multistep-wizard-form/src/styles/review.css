@@ -1,0 +1,28 @@
+.review {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.review-item {
+  background-color: #f8fafc;
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  border: 1px solid #e2e8f0;
+}
+
+.review-item strong {
+  color: #111827;
+
+  display: inline-block;
+
+  width: 130px;
+}
+
+.review-item span {
+  color: #334155;
+}

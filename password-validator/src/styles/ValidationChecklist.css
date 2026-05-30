@@ -1,0 +1,13 @@
+.checklist {
+  margin-top: 20px;
+}
+
+.valid {
+  color: green;
+  transition: 0.3s;
+}
+
+.invalid {
+  color: red;
+  transition: 0.3s;
+}

@@ -8,7 +8,7 @@ function ProfileCard({ profile }) {
         alt={profile.login}
       />
 
-      <h2>{profile.login}</h2>
+      <h2>{profile.login}</h2>  
 
       <p>{profile.bio}</p>
 
